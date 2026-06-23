@@ -1,0 +1,554 @@
+2026-06-21T14:00:32.679700+00:00 ubuntu-victim passwd[1117]: password for 'anain' changed by 'root'
+2026-06-21T14:00:32.757812+00:00 ubuntu-victim systemd-logind[1152]: New seat seat0.
+2026-06-21T14:00:32.757880+00:00 ubuntu-victim systemd-logind[1152]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-06-21T14:00:32.757885+00:00 ubuntu-victim systemd-logind[1152]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-06-21T14:00:32.757889+00:00 ubuntu-victim systemd-logind[1152]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-06-21T14:09:52.923735+00:00 ubuntu-victim login: pam_unix(login:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-21T14:09:52.976076+00:00 ubuntu-victim systemd-logind[1152]: New session '1' of user 'anain' with class 'user' and type 'tty'.
+2026-06-21T14:09:53.085449+00:00 ubuntu-victim (systemd): pam_unix(systemd-user:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-21T14:09:53.085566+00:00 ubuntu-victim systemd-logind[1152]: New session '2' of user 'anain' with class 'manager' and type 'unspecified'.
+2026-06-21T14:18:05.858539+00:00 ubuntu-victim CRON[1610]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-06-21T14:18:05.858805+00:00 ubuntu-victim CRON[1610]: pam_unix(cron:session): session closed for user root
+2026-06-21T14:18:54.043548+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-21T14:18:54.043916+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/apt install openssh-server -y
+2026-06-21T14:20:39.586793+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-21T14:25:08.823585+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-21T14:25:08.866054+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/systemctl start ssh
+2026-06-21T14:25:08.886557+00:00 ubuntu-victim sshd[2122]: Server listening on 0.0.0.0 port 22.
+2026-06-21T14:25:08.892693+00:00 ubuntu-victim sshd[2122]: Server listening on :: port 22.
+2026-06-21T14:25:08.894743+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-21T14:25:53.096166+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-21T14:25:53.096445+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/sbin/adduser testuser
+2026-06-21T14:25:53.249171+00:00 ubuntu-victim groupadd[2143]: group added to /etc/group: name=testuser, GID=1001
+2026-06-21T14:25:53.259972+00:00 ubuntu-victim groupadd[2143]: group added to /etc/gshadow: name=testuser
+2026-06-21T14:25:53.260846+00:00 ubuntu-victim groupadd[2143]: new group: name=testuser, GID=1001
+2026-06-21T14:25:53.312707+00:00 ubuntu-victim useradd[2148]: new user: name=testuser, UID=1001, GID=1001, home=/home/testuser, shell=/bin/bash, from=/dev/pts/0
+2026-06-21T14:26:23.208662+00:00 ubuntu-victim passwd[2159]: pam_unix(passwd:chauthtok): password changed for testuser
+2026-06-21T14:26:29.002258+00:00 ubuntu-victim chfn[2163]: changed user 'testuser' information
+2026-06-21T14:26:35.911814+00:00 ubuntu-victim gpasswd[2170]: members of group users set by root to anain,testuser
+2026-06-21T14:26:35.915440+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-22T06:33:02.896694+00:00 ubuntu-victim systemd-logind[1029]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-06-22T06:33:02.896697+00:00 ubuntu-victim systemd-logind[1029]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-06-22T06:33:02.896700+00:00 ubuntu-victim systemd-logind[1029]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-06-22T06:33:02.896702+00:00 ubuntu-victim systemd-logind[1029]: New seat seat0.
+2026-06-22T06:34:54.756457+00:00 ubuntu-victim systemd-logind[1023]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-06-22T06:34:54.756460+00:00 ubuntu-victim systemd-logind[1023]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-06-22T06:34:54.756464+00:00 ubuntu-victim systemd-logind[1023]: New seat seat0.
+2026-06-22T06:34:54.756535+00:00 ubuntu-victim systemd-logind[1023]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-06-22T06:36:28.879547+00:00 ubuntu-victim login: pam_unix(login:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-22T06:36:28.900995+00:00 ubuntu-victim systemd-logind[1023]: New session '1' of user 'anain' with class 'user' and type 'tty'.
+2026-06-22T06:36:28.958773+00:00 ubuntu-victim (systemd): pam_unix(systemd-user:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-22T06:36:28.959672+00:00 ubuntu-victim systemd-logind[1023]: New session '2' of user 'anain' with class 'manager' and type 'unspecified'.
+2026-06-22T06:47:35.160328+00:00 ubuntu-victim sshd[2328]: Server listening on 0.0.0.0 port 22.
+2026-06-22T06:47:35.163454+00:00 ubuntu-victim sshd[2328]: Server listening on :: port 22.
+2026-06-22T06:47:35.262679+00:00 ubuntu-victim sshd-session[2330]: Received disconnect from 192.168.56.101 port 48496:11: Bye Bye [preauth]
+2026-06-22T06:47:35.266151+00:00 ubuntu-victim sshd-session[2330]: Disconnected from authenticating user testuser 192.168.56.101 port 48496 [preauth]
+2026-06-22T06:47:35.910122+00:00 ubuntu-victim unix_chkpwd[2340]: password check failed for user (testuser)
+2026-06-22T06:47:35.927515+00:00 ubuntu-victim sshd-session[2333]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:47:35.928724+00:00 ubuntu-victim unix_chkpwd[2341]: password check failed for user (testuser)
+2026-06-22T06:47:35.938035+00:00 ubuntu-victim sshd-session[2332]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:47:35.942156+00:00 ubuntu-victim unix_chkpwd[2342]: password check failed for user (testuser)
+2026-06-22T06:47:35.948269+00:00 ubuntu-victim sshd-session[2334]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:47:35.949576+00:00 ubuntu-victim unix_chkpwd[2343]: password check failed for user (testuser)
+2026-06-22T06:47:35.950090+00:00 ubuntu-victim sshd-session[2335]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:47:37.603876+00:00 ubuntu-victim sshd-session[2334]: Failed password for testuser from 192.168.56.101 port 48528 ssh2
+2026-06-22T06:47:37.916373+00:00 ubuntu-victim sshd-session[2333]: Failed password for testuser from 192.168.56.101 port 48522 ssh2
+2026-06-22T06:47:38.006061+00:00 ubuntu-victim sshd-session[2332]: Failed password for testuser from 192.168.56.101 port 48510 ssh2
+2026-06-22T06:47:38.009400+00:00 ubuntu-victim sshd-session[2335]: Failed password for testuser from 192.168.56.101 port 48506 ssh2
+2026-06-22T06:47:39.604509+00:00 ubuntu-victim unix_chkpwd[2344]: password check failed for user (testuser)
+2026-06-22T06:47:39.654105+00:00 ubuntu-victim unix_chkpwd[2345]: password check failed for user (testuser)
+2026-06-22T06:47:39.715647+00:00 ubuntu-victim unix_chkpwd[2346]: password check failed for user (testuser)
+2026-06-22T06:47:39.766071+00:00 ubuntu-victim sshd-session[2334]: Accepted password for testuser from 192.168.56.101 port 48528 ssh2
+2026-06-22T06:47:39.769824+00:00 ubuntu-victim sshd-session[2334]: pam_unix(sshd:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+2026-06-22T06:47:39.788222+00:00 ubuntu-victim systemd-logind[1023]: New session '3' of user 'testuser' with class 'user' and type 'tty'.
+2026-06-22T06:47:39.853506+00:00 ubuntu-victim (systemd): pam_unix(systemd-user:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+2026-06-22T06:47:39.855889+00:00 ubuntu-victim systemd-logind[1023]: New session '4' of user 'testuser' with class 'manager' and type 'unspecified'.
+2026-06-22T06:47:40.769855+00:00 ubuntu-victim sshd-session[2425]: Connection closed by 192.168.56.101 port 48528
+2026-06-22T06:47:40.771575+00:00 ubuntu-victim sshd-session[2334]: pam_unix(sshd:session): session closed for user testuser
+2026-06-22T06:47:40.779121+00:00 ubuntu-victim systemd-logind[1023]: Session 3 logged out. Waiting for processes to exit.
+2026-06-22T06:47:40.782038+00:00 ubuntu-victim systemd-logind[1023]: Removed session 3.
+2026-06-22T06:47:41.495943+00:00 ubuntu-victim sshd-session[2333]: Failed password for testuser from 192.168.56.101 port 48522 ssh2
+2026-06-22T06:47:41.890245+00:00 ubuntu-victim sshd-session[2335]: Failed password for testuser from 192.168.56.101 port 48506 ssh2
+2026-06-22T06:47:42.345411+00:00 ubuntu-victim sshd-session[2332]: Failed password for testuser from 192.168.56.101 port 48510 ssh2
+2026-06-22T06:47:43.203152+00:00 ubuntu-victim sshd-session[2333]: Connection closed by authenticating user testuser 192.168.56.101 port 48522 [preauth]
+2026-06-22T06:47:43.205912+00:00 ubuntu-victim sshd-session[2333]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:47:43.231400+00:00 ubuntu-victim sshd-session[2332]: Connection closed by authenticating user testuser 192.168.56.101 port 48510 [preauth]
+2026-06-22T06:47:43.231915+00:00 ubuntu-victim sshd-session[2332]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:47:43.280947+00:00 ubuntu-victim sshd-session[2335]: Connection closed by authenticating user testuser 192.168.56.101 port 48506 [preauth]
+2026-06-22T06:47:43.281244+00:00 ubuntu-victim sshd-session[2335]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:47:51.032194+00:00 ubuntu-victim systemd-logind[1023]: Removed session 4.
+2026-06-22T06:49:35.624272+00:00 ubuntu-victim systemd-logind[1024]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-06-22T06:49:35.624396+00:00 ubuntu-victim systemd-logind[1024]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-06-22T06:49:35.624422+00:00 ubuntu-victim systemd-logind[1024]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-06-22T06:49:35.624441+00:00 ubuntu-victim systemd-logind[1024]: New seat seat0.
+2026-06-22T06:50:06.706474+00:00 ubuntu-victim unix_chkpwd[1314]: password check failed for user (anain)
+2026-06-22T06:50:06.707236+00:00 ubuntu-victim login: pam_unix(login:auth): authentication failure; logname= uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=anain
+2026-06-22T06:50:10.128231+00:00 ubuntu-victim login: FAILED LOGIN 1 FROM tty1 FOR anain, Authentication failure
+2026-06-22T06:50:22.325700+00:00 ubuntu-victim login: pam_unix(login:auth): check pass; user unknown
+2026-06-22T06:50:22.325861+00:00 ubuntu-victim login: pam_unix(login:auth): authentication failure; logname= uid=0 euid=0 tty=/dev/tty1 ruser= rhost= 
+2026-06-22T06:50:25.838092+00:00 ubuntu-victim login: FAILED LOGIN 2 FROM tty1 FOR Password@123, Authentication failure
+2026-06-22T06:50:34.972175+00:00 ubuntu-victim login: pam_unix(login:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-22T06:50:34.997258+00:00 ubuntu-victim systemd-logind[1024]: New session '1' of user 'anain' with class 'user' and type 'tty'.
+2026-06-22T06:50:35.071519+00:00 ubuntu-victim (systemd): pam_unix(systemd-user:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-22T06:50:35.071618+00:00 ubuntu-victim systemd-logind[1024]: New session '2' of user 'anain' with class 'manager' and type 'unspecified'.
+2026-06-22T06:52:47.451310+00:00 ubuntu-victim sshd[1480]: Server listening on 0.0.0.0 port 22.
+2026-06-22T06:52:47.453897+00:00 ubuntu-victim sshd[1480]: Server listening on :: port 22.
+2026-06-22T06:52:47.558899+00:00 ubuntu-victim sshd-session[1482]: Received disconnect from 192.168.56.101 port 39428:11: Bye Bye [preauth]
+2026-06-22T06:52:47.559220+00:00 ubuntu-victim sshd-session[1482]: Disconnected from authenticating user testuser 192.168.56.101 port 39428 [preauth]
+2026-06-22T06:52:48.810230+00:00 ubuntu-victim unix_chkpwd[1492]: password check failed for user (testuser)
+2026-06-22T06:52:48.820721+00:00 ubuntu-victim unix_chkpwd[1493]: password check failed for user (testuser)
+2026-06-22T06:52:48.824326+00:00 ubuntu-victim sshd-session[1484]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:48.844674+00:00 ubuntu-victim sshd-session[1486]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:48.848566+00:00 ubuntu-victim unix_chkpwd[1494]: password check failed for user (testuser)
+2026-06-22T06:52:48.850371+00:00 ubuntu-victim unix_chkpwd[1495]: password check failed for user (testuser)
+2026-06-22T06:52:48.850912+00:00 ubuntu-victim sshd-session[1487]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:48.851371+00:00 ubuntu-victim sshd-session[1485]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:50.638750+00:00 ubuntu-victim sshd-session[1484]: Failed password for testuser from 192.168.56.101 port 39430 ssh2
+2026-06-22T06:52:50.711549+00:00 ubuntu-victim sshd-session[1486]: Failed password for testuser from 192.168.56.101 port 39450 ssh2
+2026-06-22T06:52:51.131894+00:00 ubuntu-victim sshd-session[1485]: Failed password for testuser from 192.168.56.101 port 39442 ssh2
+2026-06-22T06:52:51.136893+00:00 ubuntu-victim sshd-session[1487]: Failed password for testuser from 192.168.56.101 port 39454 ssh2
+2026-06-22T06:52:51.905527+00:00 ubuntu-victim unix_chkpwd[1496]: password check failed for user (testuser)
+2026-06-22T06:52:52.035491+00:00 ubuntu-victim unix_chkpwd[1498]: password check failed for user (testuser)
+2026-06-22T06:52:52.039303+00:00 ubuntu-victim unix_chkpwd[1497]: password check failed for user (testuser)
+2026-06-22T06:52:52.074710+00:00 ubuntu-victim sshd-session[1485]: Accepted password for testuser from 192.168.56.101 port 39442 ssh2
+2026-06-22T06:52:52.076924+00:00 ubuntu-victim sshd-session[1485]: pam_unix(sshd:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+2026-06-22T06:52:52.091388+00:00 ubuntu-victim systemd-logind[1024]: New session '3' of user 'testuser' with class 'user' and type 'tty'.
+2026-06-22T06:52:52.161723+00:00 ubuntu-victim (systemd): pam_unix(systemd-user:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+2026-06-22T06:52:52.163489+00:00 ubuntu-victim systemd-logind[1024]: New session '4' of user 'testuser' with class 'manager' and type 'unspecified'.
+2026-06-22T06:52:53.363969+00:00 ubuntu-victim sshd-session[1575]: Connection closed by 192.168.56.101 port 39442
+2026-06-22T06:52:53.366163+00:00 ubuntu-victim sshd-session[1485]: pam_unix(sshd:session): session closed for user testuser
+2026-06-22T06:52:53.380469+00:00 ubuntu-victim systemd-logind[1024]: Session 3 logged out. Waiting for processes to exit.
+2026-06-22T06:52:53.382084+00:00 ubuntu-victim systemd-logind[1024]: Removed session 3.
+2026-06-22T06:52:53.997476+00:00 ubuntu-victim sshd-session[1487]: Failed password for testuser from 192.168.56.101 port 39454 ssh2
+2026-06-22T06:52:54.003726+00:00 ubuntu-victim sshd-session[1486]: Failed password for testuser from 192.168.56.101 port 39450 ssh2
+2026-06-22T06:52:54.360665+00:00 ubuntu-victim sshd-session[1484]: Failed password for testuser from 192.168.56.101 port 39430 ssh2
+2026-06-22T06:52:55.548165+00:00 ubuntu-victim sshd-session[1484]: Connection closed by authenticating user testuser 192.168.56.101 port 39430 [preauth]
+2026-06-22T06:52:55.550479+00:00 ubuntu-victim sshd-session[1484]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:55.584182+00:00 ubuntu-victim sshd-session[1486]: Connection closed by authenticating user testuser 192.168.56.101 port 39450 [preauth]
+2026-06-22T06:52:55.584452+00:00 ubuntu-victim sshd-session[1486]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:55.600497+00:00 ubuntu-victim sshd-session[1487]: Connection closed by authenticating user testuser 192.168.56.101 port 39454 [preauth]
+2026-06-22T06:52:55.600766+00:00 ubuntu-victim sshd-session[1487]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:58.123685+00:00 ubuntu-victim sshd-session[1577]: Received disconnect from 192.168.56.101 port 41862:11: Bye Bye [preauth]
+2026-06-22T06:52:58.124706+00:00 ubuntu-victim sshd-session[1577]: Disconnected from authenticating user testuser 192.168.56.101 port 41862 [preauth]
+2026-06-22T06:52:58.960206+00:00 ubuntu-victim unix_chkpwd[1590]: password check failed for user (testuser)
+2026-06-22T06:52:58.965505+00:00 ubuntu-victim sshd-session[1580]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:58.981116+00:00 ubuntu-victim unix_chkpwd[1587]: password check failed for user (testuser)
+2026-06-22T06:52:58.983580+00:00 ubuntu-victim unix_chkpwd[1589]: password check failed for user (testuser)
+2026-06-22T06:52:58.986644+00:00 ubuntu-victim sshd-session[1579]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:58.987123+00:00 ubuntu-victim sshd-session[1581]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:52:58.992239+00:00 ubuntu-victim unix_chkpwd[1588]: password check failed for user (testuser)
+2026-06-22T06:52:58.992808+00:00 ubuntu-victim sshd-session[1582]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:53:00.786831+00:00 ubuntu-victim sshd-session[1582]: Failed password for testuser from 192.168.56.101 port 41902 ssh2
+2026-06-22T06:53:00.808463+00:00 ubuntu-victim sshd-session[1579]: Failed password for testuser from 192.168.56.101 port 41864 ssh2
+2026-06-22T06:53:01.160699+00:00 ubuntu-victim sshd-session[1580]: Failed password for testuser from 192.168.56.101 port 41880 ssh2
+2026-06-22T06:53:01.395666+00:00 ubuntu-victim sshd-session[1581]: Failed password for testuser from 192.168.56.101 port 41890 ssh2
+2026-06-22T06:53:02.560260+00:00 ubuntu-victim unix_chkpwd[1591]: password check failed for user (testuser)
+2026-06-22T06:53:02.598382+00:00 ubuntu-victim unix_chkpwd[1592]: password check failed for user (testuser)
+2026-06-22T06:53:02.620031+00:00 ubuntu-victim unix_chkpwd[1593]: password check failed for user (testuser)
+2026-06-22T06:53:02.849829+00:00 ubuntu-victim sshd-session[1580]: Accepted password for testuser from 192.168.56.101 port 41880 ssh2
+2026-06-22T06:53:02.851817+00:00 ubuntu-victim sshd-session[1580]: pam_unix(sshd:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+2026-06-22T06:53:02.854883+00:00 ubuntu-victim systemd-logind[1024]: New session '5' of user 'testuser' with class 'user' and type 'tty'.
+2026-06-22T06:53:03.087180+00:00 ubuntu-victim sshd-session[1639]: Connection closed by 192.168.56.101 port 41880
+2026-06-22T06:53:03.088928+00:00 ubuntu-victim sshd-session[1580]: pam_unix(sshd:session): session closed for user testuser
+2026-06-22T06:53:03.097689+00:00 ubuntu-victim systemd-logind[1024]: Session 5 logged out. Waiting for processes to exit.
+2026-06-22T06:53:03.100507+00:00 ubuntu-victim systemd-logind[1024]: Removed session 5.
+2026-06-22T06:53:03.977400+00:00 ubuntu-victim sshd-session[1582]: Failed password for testuser from 192.168.56.101 port 41902 ssh2
+2026-06-22T06:53:04.235186+00:00 ubuntu-victim sshd-session[1582]: Connection closed by authenticating user testuser 192.168.56.101 port 41902 [preauth]
+2026-06-22T06:53:04.237460+00:00 ubuntu-victim sshd-session[1582]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:53:04.449466+00:00 ubuntu-victim sshd-session[1581]: Failed password for testuser from 192.168.56.101 port 41890 ssh2
+2026-06-22T06:53:05.101513+00:00 ubuntu-victim sshd-session[1579]: Failed password for testuser from 192.168.56.101 port 41864 ssh2
+2026-06-22T06:53:06.099507+00:00 ubuntu-victim sshd-session[1581]: Connection closed by authenticating user testuser 192.168.56.101 port 41890 [preauth]
+2026-06-22T06:53:06.101641+00:00 ubuntu-victim sshd-session[1581]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:53:06.140051+00:00 ubuntu-victim sshd-session[1579]: Connection closed by authenticating user testuser 192.168.56.101 port 41864 [preauth]
+2026-06-22T06:53:06.142490+00:00 ubuntu-victim sshd-session[1579]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=testuser
+2026-06-22T06:53:06.142953+00:00 ubuntu-victim sshd[1480]: srclimit_penalise: 192.168.56.101/32: activating ipv4 penalty of 20 seconds for penalty: failed authentication
+2026-06-22T06:53:13.281864+00:00 ubuntu-victim systemd-logind[1024]: Removed session 4.
+2026-06-22T06:55:43.885997+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-22T06:55:43.896125+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cat /var/log/auth.log
+2026-06-22T06:55:43.913658+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-22T07:17:01.066431+00:00 ubuntu-victim CRON[1729]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-06-22T07:17:01.085443+00:00 ubuntu-victim CRON[1729]: pam_unix(cron:session): session closed for user root
+2026-06-22T08:01:38.926262+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-22T08:01:38.940220+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/anain/auth.log
+2026-06-22T08:01:38.946331+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-22T08:14:03.082872+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-22T08:14:03.127568+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/anain/auth.log
+2026-06-22T08:14:03.127756+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-22T08:16:05.981307+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-22T08:16:05.981946+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/anain/auth.log
+2026-06-22T08:16:05.991296+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-22T08:17:01.137424+00:00 ubuntu-victim CRON[1948]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-06-22T08:17:01.147023+00:00 ubuntu-victim CRON[1948]: pam_unix(cron:session): session closed for user root
+2026-06-22T08:27:24.440394+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-22T08:27:24.452625+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/chmod 644 /home/anain/auth.log
+2026-06-22T08:27:24.458708+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-22T09:17:01.190049+00:00 ubuntu-victim CRON[2134]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-06-22T09:17:01.211150+00:00 ubuntu-victim CRON[2134]: pam_unix(cron:session): session closed for user root
+2026-06-23T09:49:44.886978+00:00 ubuntu-victim systemd-logind[1028]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-06-23T09:49:44.886981+00:00 ubuntu-victim systemd-logind[1028]: Watching system buttons on /dev/input/event1 (Sleep Button)
+2026-06-23T09:49:44.886988+00:00 ubuntu-victim systemd-logind[1028]: New seat seat0.
+2026-06-23T09:49:44.887020+00:00 ubuntu-victim systemd-logind[1028]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+2026-06-23T09:50:23.296697+00:00 ubuntu-victim unix_chkpwd[1373]: password check failed for user (anain)
+2026-06-23T09:50:23.299366+00:00 ubuntu-victim login: pam_unix(login:auth): authentication failure; logname= uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=anain
+2026-06-23T09:50:26.006531+00:00 ubuntu-victim login: FAILED LOGIN 1 FROM tty1 FOR anain, Authentication failure
+2026-06-23T09:52:16.346874+00:00 ubuntu-victim login: pam_unix(login:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-23T09:52:16.425820+00:00 ubuntu-victim systemd-logind[1028]: New session '1' of user 'anain' with class 'user' and type 'tty'.
+2026-06-23T09:52:16.533643+00:00 ubuntu-victim (systemd): pam_unix(systemd-user:session): session opened for user anain(uid=1000) by anain(uid=0)
+2026-06-23T09:52:16.533813+00:00 ubuntu-victim systemd-logind[1028]: New session '2' of user 'anain' with class 'manager' and type 'unspecified'.
+2026-06-23T10:04:27.898947+00:00 ubuntu-victim sshd[1547]: Server listening on 0.0.0.0 port 22.
+2026-06-23T10:04:27.903422+00:00 ubuntu-victim sshd[1547]: Server listening on :: port 22.
+2026-06-23T10:04:28.047362+00:00 ubuntu-victim sshd-session[1549]: Received disconnect from 192.168.56.101 port 33226:11: Bye Bye [preauth]
+2026-06-23T10:04:28.047780+00:00 ubuntu-victim sshd-session[1549]: Disconnected from authenticating user root 192.168.56.101 port 33226 [preauth]
+2026-06-23T10:04:28.579095+00:00 ubuntu-victim unix_chkpwd[1560]: password check failed for user (root)
+2026-06-23T10:04:28.583240+00:00 ubuntu-victim unix_chkpwd[1559]: password check failed for user (root)
+2026-06-23T10:04:28.584795+00:00 ubuntu-victim sshd-session[1553]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:28.586027+00:00 ubuntu-victim sshd-session[1552]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:28.588832+00:00 ubuntu-victim unix_chkpwd[1561]: password check failed for user (root)
+2026-06-23T10:04:28.591788+00:00 ubuntu-victim sshd-session[1554]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:28.593534+00:00 ubuntu-victim unix_chkpwd[1562]: password check failed for user (root)
+2026-06-23T10:04:28.594365+00:00 ubuntu-victim sshd-session[1551]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:30.190027+00:00 ubuntu-victim sshd-session[1553]: Failed password for root from 192.168.56.101 port 33234 ssh2
+2026-06-23T10:04:30.247743+00:00 ubuntu-victim sshd-session[1551]: Failed password for root from 192.168.56.101 port 33232 ssh2
+2026-06-23T10:04:30.640937+00:00 ubuntu-victim sshd-session[1554]: Failed password for root from 192.168.56.101 port 33266 ssh2
+2026-06-23T10:04:31.209537+00:00 ubuntu-victim sshd-session[1552]: Failed password for root from 192.168.56.101 port 33236 ssh2
+2026-06-23T10:04:31.475312+00:00 ubuntu-victim unix_chkpwd[1563]: password check failed for user (root)
+2026-06-23T10:04:31.502183+00:00 ubuntu-victim unix_chkpwd[1564]: password check failed for user (root)
+2026-06-23T10:04:31.509255+00:00 ubuntu-victim unix_chkpwd[1565]: password check failed for user (root)
+2026-06-23T10:04:31.519561+00:00 ubuntu-victim unix_chkpwd[1566]: password check failed for user (root)
+2026-06-23T10:04:33.374683+00:00 ubuntu-victim sshd-session[1551]: Failed password for root from 192.168.56.101 port 33232 ssh2
+2026-06-23T10:04:33.620649+00:00 ubuntu-victim sshd-session[1552]: Failed password for root from 192.168.56.101 port 33236 ssh2
+2026-06-23T10:04:33.692908+00:00 ubuntu-victim sshd-session[1554]: Failed password for root from 192.168.56.101 port 33266 ssh2
+2026-06-23T10:04:33.877885+00:00 ubuntu-victim sshd-session[1553]: Failed password for root from 192.168.56.101 port 33234 ssh2
+2026-06-23T10:04:34.391789+00:00 ubuntu-victim unix_chkpwd[1567]: password check failed for user (root)
+2026-06-23T10:04:34.408704+00:00 ubuntu-victim unix_chkpwd[1568]: password check failed for user (root)
+2026-06-23T10:04:34.420849+00:00 ubuntu-victim unix_chkpwd[1569]: password check failed for user (root)
+2026-06-23T10:04:34.436401+00:00 ubuntu-victim unix_chkpwd[1570]: password check failed for user (root)
+2026-06-23T10:04:35.790666+00:00 ubuntu-victim sshd-session[1551]: Failed password for root from 192.168.56.101 port 33232 ssh2
+2026-06-23T10:04:35.904572+00:00 ubuntu-victim sshd-session[1551]: Received disconnect from 192.168.56.101 port 33232:11: Bye Bye [preauth]
+2026-06-23T10:04:35.904789+00:00 ubuntu-victim sshd-session[1551]: Disconnected from authenticating user root 192.168.56.101 port 33232 [preauth]
+2026-06-23T10:04:35.904839+00:00 ubuntu-victim sshd-session[1551]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:36.006186+00:00 ubuntu-victim sshd-session[1571]: Invalid user admin from 192.168.56.101 port 34486
+2026-06-23T10:04:36.016208+00:00 ubuntu-victim sshd-session[1571]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:36.016288+00:00 ubuntu-victim sshd-session[1571]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:04:36.310668+00:00 ubuntu-victim sshd-session[1554]: Failed password for root from 192.168.56.101 port 33266 ssh2
+2026-06-23T10:04:36.475921+00:00 ubuntu-victim sshd-session[1553]: Failed password for root from 192.168.56.101 port 33234 ssh2
+2026-06-23T10:04:36.601559+00:00 ubuntu-victim sshd-session[1552]: Failed password for root from 192.168.56.101 port 33236 ssh2
+2026-06-23T10:04:37.316157+00:00 ubuntu-victim sshd-session[1553]: Received disconnect from 192.168.56.101 port 33234:11: Bye Bye [preauth]
+2026-06-23T10:04:37.316387+00:00 ubuntu-victim sshd-session[1553]: Disconnected from authenticating user root 192.168.56.101 port 33234 [preauth]
+2026-06-23T10:04:37.320494+00:00 ubuntu-victim sshd-session[1553]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:37.332774+00:00 ubuntu-victim sshd-session[1554]: Received disconnect from 192.168.56.101 port 33266:11: Bye Bye [preauth]
+2026-06-23T10:04:37.332999+00:00 ubuntu-victim sshd-session[1554]: Disconnected from authenticating user root 192.168.56.101 port 33266 [preauth]
+2026-06-23T10:04:37.338278+00:00 ubuntu-victim sshd-session[1554]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:37.357243+00:00 ubuntu-victim sshd-session[1552]: Received disconnect from 192.168.56.101 port 33236:11: Bye Bye [preauth]
+2026-06-23T10:04:37.357659+00:00 ubuntu-victim sshd-session[1552]: Disconnected from authenticating user root 192.168.56.101 port 33236 [preauth]
+2026-06-23T10:04:37.358060+00:00 ubuntu-victim sshd-session[1552]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:04:37.376526+00:00 ubuntu-victim sshd[1547]: srclimit_penalise: 192.168.56.101/32: activating ipv4 penalty of 18 seconds for penalty: failed authentication
+2026-06-23T10:04:37.528945+00:00 ubuntu-victim sshd-session[1576]: Invalid user admin from 192.168.56.101 port 34514
+2026-06-23T10:04:37.529923+00:00 ubuntu-victim sshd-session[1575]: Invalid user admin from 192.168.56.101 port 34500
+2026-06-23T10:04:37.537748+00:00 ubuntu-victim sshd-session[1577]: Invalid user admin from 192.168.56.101 port 34518
+2026-06-23T10:04:37.547506+00:00 ubuntu-victim sshd-session[1575]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:37.547855+00:00 ubuntu-victim sshd-session[1575]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:04:37.549640+00:00 ubuntu-victim sshd-session[1576]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:37.549981+00:00 ubuntu-victim sshd-session[1577]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:37.550097+00:00 ubuntu-victim sshd-session[1577]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:04:37.550275+00:00 ubuntu-victim sshd-session[1576]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:04:37.809281+00:00 ubuntu-victim sshd-session[1571]: Failed password for invalid user admin from 192.168.56.101 port 34486 ssh2
+2026-06-23T10:04:38.989601+00:00 ubuntu-victim sshd-session[1576]: Failed password for invalid user admin from 192.168.56.101 port 34514 ssh2
+2026-06-23T10:04:39.218990+00:00 ubuntu-victim sshd-session[1576]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:39.351276+00:00 ubuntu-victim sshd-session[1571]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:39.418643+00:00 ubuntu-victim sshd-session[1575]: Failed password for invalid user admin from 192.168.56.101 port 34500 ssh2
+2026-06-23T10:04:39.945583+00:00 ubuntu-victim sshd-session[1577]: Failed password for invalid user admin from 192.168.56.101 port 34518 ssh2
+2026-06-23T10:04:40.876774+00:00 ubuntu-victim sshd-session[1575]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:40.887216+00:00 ubuntu-victim sshd-session[1577]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:41.059824+00:00 ubuntu-victim sshd-session[1576]: Failed password for invalid user admin from 192.168.56.101 port 34514 ssh2
+2026-06-23T10:04:41.465014+00:00 ubuntu-victim sshd-session[1571]: Failed password for invalid user admin from 192.168.56.101 port 34486 ssh2
+2026-06-23T10:04:42.557992+00:00 ubuntu-victim sshd-session[1576]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:42.593124+00:00 ubuntu-victim sshd-session[1577]: Failed password for invalid user admin from 192.168.56.101 port 34518 ssh2
+2026-06-23T10:04:42.689827+00:00 ubuntu-victim sshd-session[1571]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:42.941144+00:00 ubuntu-victim sshd-session[1575]: Failed password for invalid user admin from 192.168.56.101 port 34500 ssh2
+2026-06-23T10:04:44.198631+00:00 ubuntu-victim sshd-session[1576]: Failed password for invalid user admin from 192.168.56.101 port 34514 ssh2
+2026-06-23T10:04:44.217639+00:00 ubuntu-victim sshd-session[1575]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:44.228480+00:00 ubuntu-victim sshd-session[1577]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:04:44.245298+00:00 ubuntu-victim sshd[1547]: drop connection #4 from [192.168.56.101]:33124 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:04:44.246573+00:00 ubuntu-victim sshd-session[1571]: Failed password for invalid user admin from 192.168.56.101 port 34486 ssh2
+2026-06-23T10:04:44.247604+00:00 ubuntu-victim sshd-session[1576]: Received disconnect from 192.168.56.101 port 34514:11: Bye Bye [preauth]
+2026-06-23T10:04:44.247934+00:00 ubuntu-victim sshd-session[1576]: Disconnected from invalid user admin 192.168.56.101 port 34514 [preauth]
+2026-06-23T10:04:44.248121+00:00 ubuntu-victim sshd-session[1576]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:04:44.361657+00:00 ubuntu-victim sshd-session[1571]: Received disconnect from 192.168.56.101 port 34486:11: Bye Bye [preauth]
+2026-06-23T10:04:44.362045+00:00 ubuntu-victim sshd[1547]: drop connection #3 from [192.168.56.101]:33132 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:04:44.364834+00:00 ubuntu-victim sshd-session[1571]: Disconnected from invalid user admin 192.168.56.101 port 34486 [preauth]
+2026-06-23T10:04:44.365119+00:00 ubuntu-victim sshd-session[1571]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:04:44.378625+00:00 ubuntu-victim sshd[1547]: drop connection #2 from [192.168.56.101]:33142 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:04:44.392979+00:00 ubuntu-victim sshd[1547]: drop connection #2 from [192.168.56.101]:33144 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:04:44.406410+00:00 ubuntu-victim sshd[1547]: drop connection #2 from [192.168.56.101]:33154 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:04:44.419690+00:00 ubuntu-victim sshd[1547]: drop connection #2 from [192.168.56.101]:33166 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:04:44.436004+00:00 ubuntu-victim sshd[1547]: drop connection #2 from [192.168.56.101]:33178 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:04:45.754709+00:00 ubuntu-victim sshd-session[1577]: Failed password for invalid user admin from 192.168.56.101 port 34518 ssh2
+2026-06-23T10:04:45.904244+00:00 ubuntu-victim sshd-session[1577]: Received disconnect from 192.168.56.101 port 34518:11: Bye Bye [preauth]
+2026-06-23T10:04:45.904483+00:00 ubuntu-victim sshd-session[1577]: Disconnected from invalid user admin 192.168.56.101 port 34518 [preauth]
+2026-06-23T10:04:45.907582+00:00 ubuntu-victim sshd-session[1577]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:04:46.038525+00:00 ubuntu-victim sshd-session[1575]: Failed password for invalid user admin from 192.168.56.101 port 34500 ssh2
+2026-06-23T10:04:47.559346+00:00 ubuntu-victim sshd-session[1575]: Received disconnect from 192.168.56.101 port 34500:11: Bye Bye [preauth]
+2026-06-23T10:04:47.564601+00:00 ubuntu-victim sshd-session[1575]: Disconnected from invalid user admin 192.168.56.101 port 34500 [preauth]
+2026-06-23T10:04:47.564711+00:00 ubuntu-victim sshd-session[1575]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:26.533908+00:00 ubuntu-victim sshd-session[1583]: Received disconnect from 192.168.56.101 port 38152:11: Bye Bye [preauth]
+2026-06-23T10:06:26.579045+00:00 ubuntu-victim sshd-session[1583]: Disconnected from authenticating user root 192.168.56.101 port 38152 [preauth]
+2026-06-23T10:06:27.081548+00:00 ubuntu-victim sshd[1547]: drop connection #10 from [192.168.56.101]:38254 on [192.168.56.102]:22 Maxstartups
+2026-06-23T10:06:27.508019+00:00 ubuntu-victim unix_chkpwd[1609]: password check failed for user (root)
+2026-06-23T10:06:27.554634+00:00 ubuntu-victim sshd-session[1585]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:27.560605+00:00 ubuntu-victim sshd-session[1589]: Invalid user admin from 192.168.56.101 port 38190
+2026-06-23T10:06:27.610562+00:00 ubuntu-victim unix_chkpwd[1612]: password check failed for user (root)
+2026-06-23T10:06:27.625866+00:00 ubuntu-victim unix_chkpwd[1613]: password check failed for user (root)
+2026-06-23T10:06:27.635899+00:00 ubuntu-victim sshd-session[1587]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:27.636964+00:00 ubuntu-victim sshd-session[1586]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:27.690074+00:00 ubuntu-victim sshd-session[1589]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:06:27.690362+00:00 ubuntu-victim sshd-session[1589]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:27.724189+00:00 ubuntu-victim unix_chkpwd[1615]: password check failed for user (root)
+2026-06-23T10:06:27.767226+00:00 ubuntu-victim sshd-session[1588]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:27.830035+00:00 ubuntu-victim unix_chkpwd[1617]: password check failed for user (root)
+2026-06-23T10:06:27.876474+00:00 ubuntu-victim sshd-session[1594]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:27.901848+00:00 ubuntu-victim unix_chkpwd[1618]: password check failed for user (root)
+2026-06-23T10:06:27.943916+00:00 ubuntu-victim unix_chkpwd[1621]: password check failed for user (root)
+2026-06-23T10:06:27.948567+00:00 ubuntu-victim unix_chkpwd[1622]: password check failed for user (root)
+2026-06-23T10:06:27.953590+00:00 ubuntu-victim sshd-session[1596]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:27.954724+00:00 ubuntu-victim sshd-session[1591]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:27.959641+00:00 ubuntu-victim sshd-session[1590]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:28.012995+00:00 ubuntu-victim sshd-session[1602]: Invalid user admin from 192.168.56.101 port 38270
+2026-06-23T10:06:28.054819+00:00 ubuntu-victim sshd-session[1602]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:06:28.055013+00:00 ubuntu-victim sshd-session[1602]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:28.062554+00:00 ubuntu-victim unix_chkpwd[1623]: password check failed for user (root)
+2026-06-23T10:06:28.073809+00:00 ubuntu-victim sshd-session[1597]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:28.088657+00:00 ubuntu-victim sshd-session[1604]: Invalid user admin from 192.168.56.101 port 38274
+2026-06-23T10:06:28.110934+00:00 ubuntu-victim unix_chkpwd[1624]: password check failed for user (root)
+2026-06-23T10:06:28.115484+00:00 ubuntu-victim sshd-session[1601]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:28.116702+00:00 ubuntu-victim sshd-session[1604]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:06:28.118318+00:00 ubuntu-victim sshd-session[1604]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:28.135232+00:00 ubuntu-victim unix_chkpwd[1625]: password check failed for user (root)
+2026-06-23T10:06:28.136232+00:00 ubuntu-victim sshd-session[1606]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T10:06:28.159874+00:00 ubuntu-victim sshd-session[1608]: Invalid user admin from 192.168.56.101 port 38286
+2026-06-23T10:06:28.168026+00:00 ubuntu-victim sshd-session[1608]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:06:28.168134+00:00 ubuntu-victim sshd-session[1608]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:29.045525+00:00 ubuntu-victim sshd-session[1585]: Failed password for root from 192.168.56.101 port 38156 ssh2
+2026-06-23T10:06:29.410695+00:00 ubuntu-victim sshd-session[1594]: Failed password for root from 192.168.56.101 port 38226 ssh2
+2026-06-23T10:06:29.478011+00:00 ubuntu-victim sshd-session[1586]: Failed password for root from 192.168.56.101 port 38160 ssh2
+2026-06-23T10:06:29.673784+00:00 ubuntu-victim sshd-session[1601]: Failed password for root from 192.168.56.101 port 38266 ssh2
+2026-06-23T10:06:29.700786+00:00 ubuntu-victim sshd-session[1606]: Failed password for root from 192.168.56.101 port 38280 ssh2
+2026-06-23T10:06:29.821864+00:00 ubuntu-victim sshd-session[1597]: Failed password for root from 192.168.56.101 port 38240 ssh2
+2026-06-23T10:06:29.828052+00:00 ubuntu-victim sshd-session[1604]: Failed password for invalid user admin from 192.168.56.101 port 38274 ssh2
+2026-06-23T10:06:29.894320+00:00 ubuntu-victim sshd-session[1608]: Failed password for invalid user admin from 192.168.56.101 port 38286 ssh2
+2026-06-23T10:06:29.921309+00:00 ubuntu-victim sshd-session[1588]: Failed password for root from 192.168.56.101 port 38180 ssh2
+2026-06-23T10:06:29.938395+00:00 ubuntu-victim sshd-session[1589]: Failed password for invalid user admin from 192.168.56.101 port 38190 ssh2
+2026-06-23T10:06:29.944988+00:00 ubuntu-victim sshd-session[1587]: Failed password for root from 192.168.56.101 port 38162 ssh2
+2026-06-23T10:06:29.974878+00:00 ubuntu-victim sshd-session[1602]: Failed password for invalid user admin from 192.168.56.101 port 38270 ssh2
+2026-06-23T10:06:30.055833+00:00 ubuntu-victim sshd-session[1596]: Failed password for root from 192.168.56.101 port 38230 ssh2
+2026-06-23T10:06:30.174025+00:00 ubuntu-victim sshd-session[1591]: Failed password for root from 192.168.56.101 port 38210 ssh2
+2026-06-23T10:06:30.234604+00:00 ubuntu-victim sshd-session[1585]: Received disconnect from 192.168.56.101 port 38156:11: Bye Bye [preauth]
+2026-06-23T10:06:30.234861+00:00 ubuntu-victim sshd-session[1585]: Disconnected from authenticating user root 192.168.56.101 port 38156 [preauth]
+2026-06-23T10:06:30.330990+00:00 ubuntu-victim sshd-session[1626]: Invalid user admin from 192.168.56.101 port 38292
+2026-06-23T10:06:30.335850+00:00 ubuntu-victim sshd-session[1626]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:06:30.336013+00:00 ubuntu-victim sshd-session[1626]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:30.367001+00:00 ubuntu-victim sshd-session[1586]: Received disconnect from 192.168.56.101 port 38160:11: Bye Bye [preauth]
+2026-06-23T10:06:30.367392+00:00 ubuntu-victim sshd-session[1586]: Disconnected from authenticating user root 192.168.56.101 port 38160 [preauth]
+2026-06-23T10:06:30.408174+00:00 ubuntu-victim sshd-session[1587]: Received disconnect from 192.168.56.101 port 38162:11: Bye Bye [preauth]
+2026-06-23T10:06:30.408504+00:00 ubuntu-victim sshd-session[1587]: Disconnected from authenticating user root 192.168.56.101 port 38162 [preauth]
+2026-06-23T10:06:30.482883+00:00 ubuntu-victim sshd[1547]: drop connection #15 from [192.168.56.101]:38314 on [192.168.56.102]:22 Maxstartups
+2026-06-23T10:06:30.486686+00:00 ubuntu-victim sshd-session[1588]: Received disconnect from 192.168.56.101 port 38180:11: Bye Bye [preauth]
+2026-06-23T10:06:30.486867+00:00 ubuntu-victim sshd-session[1588]: Disconnected from authenticating user root 192.168.56.101 port 38180 [preauth]
+2026-06-23T10:06:30.490296+00:00 ubuntu-victim sshd[1547]: srclimit_penalise: 192.168.56.101/32: activating ipv4 penalty of 20 seconds for penalty: failed authentication
+2026-06-23T10:06:30.510664+00:00 ubuntu-victim sshd-session[1628]: Invalid user admin from 192.168.56.101 port 38294
+2026-06-23T10:06:30.521300+00:00 ubuntu-victim sshd-session[1628]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:06:30.521722+00:00 ubuntu-victim sshd-session[1628]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:30.533433+00:00 ubuntu-victim sshd-session[1630]: Invalid user admin from 192.168.56.101 port 38298
+2026-06-23T10:06:30.539642+00:00 ubuntu-victim sshd-session[1630]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T10:06:30.539806+00:00 ubuntu-victim sshd-session[1630]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T10:06:30.653158+00:00 ubuntu-victim sshd[1547]: drop connection #14 from [192.168.56.101]:38326 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:06:30.653477+00:00 ubuntu-victim sshd[1547]: PerSourcePenalties logging rate-limited: additional 8 connections dropped
+2026-06-23T10:06:30.656646+00:00 ubuntu-victim sshd-session[1594]: Received disconnect from 192.168.56.101 port 38226:11: Bye Bye [preauth]
+2026-06-23T10:06:30.665329+00:00 ubuntu-victim sshd-session[1594]: Disconnected from authenticating user root 192.168.56.101 port 38226 [preauth]
+2026-06-23T10:06:30.665646+00:00 ubuntu-victim sshd[1547]: drop connection #14 from [192.168.56.101]:38334 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:06:30.693732+00:00 ubuntu-victim sshd[1547]: drop connection #13 from [192.168.56.101]:38336 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:06:30.704748+00:00 ubuntu-victim sshd[1547]: drop connection #13 from [192.168.56.101]:38340 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:06:30.732316+00:00 ubuntu-victim sshd[1547]: drop connection #13 from [192.168.56.101]:38356 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:06:30.735838+00:00 ubuntu-victim sshd-session[1591]: Received disconnect from 192.168.56.101 port 38210:11: Bye Bye [preauth]
+2026-06-23T10:06:30.735983+00:00 ubuntu-victim sshd-session[1591]: Disconnected from authenticating user root 192.168.56.101 port 38210 [preauth]
+2026-06-23T10:06:30.736125+00:00 ubuntu-victim sshd-session[1596]: Received disconnect from 192.168.56.101 port 38230:11: Bye Bye [preauth]
+2026-06-23T10:06:30.736318+00:00 ubuntu-victim sshd-session[1596]: Disconnected from authenticating user root 192.168.56.101 port 38230 [preauth]
+2026-06-23T10:06:30.751402+00:00 ubuntu-victim sshd[1547]: drop connection #13 from [192.168.56.101]:38370 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:06:30.756849+00:00 ubuntu-victim sshd[1547]: drop connection #12 from [192.168.56.101]:38374 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T10:06:30.848447+00:00 ubuntu-victim sshd-session[1590]: Failed password for root from 192.168.56.101 port 38192 ssh2
+2026-06-23T10:06:30.899312+00:00 ubuntu-victim sshd-session[1597]: Received disconnect from 192.168.56.101 port 38240:11: Bye Bye [preauth]
+2026-06-23T10:06:30.902443+00:00 ubuntu-victim sshd-session[1597]: Disconnected from authenticating user root 192.168.56.101 port 38240 [preauth]
+2026-06-23T10:06:30.917314+00:00 ubuntu-victim sshd-session[1589]: Received disconnect from 192.168.56.101 port 38190:11: Bye Bye [preauth]
+2026-06-23T10:06:30.917562+00:00 ubuntu-victim sshd-session[1589]: Disconnected from invalid user admin 192.168.56.101 port 38190 [preauth]
+2026-06-23T10:06:30.978041+00:00 ubuntu-victim sshd-session[1601]: Received disconnect from 192.168.56.101 port 38266:11: Bye Bye [preauth]
+2026-06-23T10:06:30.978434+00:00 ubuntu-victim sshd-session[1601]: Disconnected from authenticating user root 192.168.56.101 port 38266 [preauth]
+2026-06-23T10:06:31.049484+00:00 ubuntu-victim sshd-session[1606]: Received disconnect from 192.168.56.101 port 38280:11: Bye Bye [preauth]
+2026-06-23T10:06:31.050833+00:00 ubuntu-victim sshd-session[1606]: Disconnected from authenticating user root 192.168.56.101 port 38280 [preauth]
+2026-06-23T10:06:31.385064+00:00 ubuntu-victim sshd-session[1602]: Received disconnect from 192.168.56.101 port 38270:11: Bye Bye [preauth]
+2026-06-23T10:06:31.385401+00:00 ubuntu-victim sshd-session[1602]: Disconnected from invalid user admin 192.168.56.101 port 38270 [preauth]
+2026-06-23T10:06:31.445948+00:00 ubuntu-victim sshd-session[1604]: Received disconnect from 192.168.56.101 port 38274:11: Bye Bye [preauth]
+2026-06-23T10:06:31.449468+00:00 ubuntu-victim sshd-session[1604]: Disconnected from invalid user admin 192.168.56.101 port 38274 [preauth]
+2026-06-23T10:06:31.509770+00:00 ubuntu-victim sshd-session[1608]: Received disconnect from 192.168.56.101 port 38286:11: Bye Bye [preauth]
+2026-06-23T10:06:31.510043+00:00 ubuntu-victim sshd-session[1608]: Disconnected from invalid user admin 192.168.56.101 port 38286 [preauth]
+2026-06-23T10:06:31.758441+00:00 ubuntu-victim sshd-session[1626]: Failed password for invalid user admin from 192.168.56.101 port 38292 ssh2
+2026-06-23T10:06:32.010819+00:00 ubuntu-victim sshd-session[1626]: Received disconnect from 192.168.56.101 port 38292:11: Bye Bye [preauth]
+2026-06-23T10:06:32.011190+00:00 ubuntu-victim sshd-session[1626]: Disconnected from invalid user admin 192.168.56.101 port 38292 [preauth]
+2026-06-23T10:06:32.563664+00:00 ubuntu-victim sshd-session[1628]: Failed password for invalid user admin from 192.168.56.101 port 38294 ssh2
+2026-06-23T10:06:32.671029+00:00 ubuntu-victim sshd-session[1630]: Failed password for invalid user admin from 192.168.56.101 port 38298 ssh2
+2026-06-23T10:06:33.655936+00:00 ubuntu-victim sshd-session[1590]: Received disconnect from 192.168.56.101 port 38192:11: Bye Bye [preauth]
+2026-06-23T10:06:33.659220+00:00 ubuntu-victim sshd-session[1590]: Disconnected from authenticating user root 192.168.56.101 port 38192 [preauth]
+2026-06-23T10:06:33.862667+00:00 ubuntu-victim sshd-session[1628]: Received disconnect from 192.168.56.101 port 38294:11: Bye Bye [preauth]
+2026-06-23T10:06:33.862903+00:00 ubuntu-victim sshd-session[1628]: Disconnected from invalid user admin 192.168.56.101 port 38294 [preauth]
+2026-06-23T10:06:33.881623+00:00 ubuntu-victim sshd-session[1630]: Received disconnect from 192.168.56.101 port 38298:11: Bye Bye [preauth]
+2026-06-23T10:06:33.881987+00:00 ubuntu-victim sshd-session[1630]: Disconnected from invalid user admin 192.168.56.101 port 38298 [preauth]
+2026-06-23T10:09:11.149966+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T10:09:11.189316+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log
+2026-06-23T10:09:11.189667+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-23T10:09:44.758381+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T10:09:44.758870+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log -/auth.log
+2026-06-23T10:09:44.767073+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-23T10:10:34.491408+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T10:10:34.493254+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cat /var/log/auth.log
+2026-06-23T10:10:34.567917+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-23T10:11:31.677366+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T10:11:31.722888+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/anain/auth.log
+2026-06-23T10:11:31.723186+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-23T10:12:20.847448+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T10:12:20.847987+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/chmod 644 /home/anain/auth.log
+2026-06-23T10:12:20.859319+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-23T10:17:01.308789+00:00 ubuntu-victim CRON[1739]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-06-23T10:17:01.328169+00:00 ubuntu-victim CRON[1739]: pam_unix(cron:session): session closed for user root
+2026-06-23T11:17:01.389451+00:00 ubuntu-victim CRON[1865]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-06-23T11:17:01.411527+00:00 ubuntu-victim CRON[1865]: pam_unix(cron:session): session closed for user root
+2026-06-23T12:17:01.472865+00:00 ubuntu-victim CRON[1927]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-06-23T12:17:01.490419+00:00 ubuntu-victim CRON[1927]: pam_unix(cron:session): session closed for user root
+2026-06-23T12:37:17.458071+00:00 ubuntu-victim sshd-session[1950]: Received disconnect from 192.168.56.101 port 55384:11: Bye Bye [preauth]
+2026-06-23T12:37:17.506488+00:00 ubuntu-victim sshd-session[1950]: Disconnected from authenticating user root 192.168.56.101 port 55384 [preauth]
+2026-06-23T12:37:18.095195+00:00 ubuntu-victim sshd[1547]: drop connection #11 from [192.168.56.101]:55420 on [192.168.56.102]:22 Maxstartups
+2026-06-23T12:37:18.229265+00:00 ubuntu-victim sshd[1547]: drop connection #14 from [192.168.56.101]:55556 on [192.168.56.102]:22 Maxstartups
+2026-06-23T12:37:18.375877+00:00 ubuntu-victim unix_chkpwd[1976]: password check failed for user (root)
+2026-06-23T12:37:18.396924+00:00 ubuntu-victim sshd-session[1952]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.540291+00:00 ubuntu-victim unix_chkpwd[1980]: password check failed for user (root)
+2026-06-23T12:37:18.557748+00:00 ubuntu-victim unix_chkpwd[1981]: password check failed for user (root)
+2026-06-23T12:37:18.566483+00:00 ubuntu-victim sshd-session[1953]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.595920+00:00 ubuntu-victim sshd-session[1962]: Invalid user admin from 192.168.56.101 port 55494
+2026-06-23T12:37:18.615776+00:00 ubuntu-victim sshd-session[1954]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.630910+00:00 ubuntu-victim unix_chkpwd[1983]: password check failed for user (root)
+2026-06-23T12:37:18.654349+00:00 ubuntu-victim sshd-session[1962]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:18.655356+00:00 ubuntu-victim sshd-session[1962]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:18.659725+00:00 ubuntu-victim unix_chkpwd[1984]: password check failed for user (root)
+2026-06-23T12:37:18.660519+00:00 ubuntu-victim sshd-session[1955]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.682485+00:00 ubuntu-victim sshd-session[1956]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.696927+00:00 ubuntu-victim unix_chkpwd[1985]: password check failed for user (root)
+2026-06-23T12:37:18.706856+00:00 ubuntu-victim unix_chkpwd[1986]: password check failed for user (root)
+2026-06-23T12:37:18.711210+00:00 ubuntu-victim unix_chkpwd[1987]: password check failed for user (root)
+2026-06-23T12:37:18.714265+00:00 ubuntu-victim sshd-session[1961]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.724026+00:00 ubuntu-victim sshd-session[1957]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.730877+00:00 ubuntu-victim sshd-session[1959]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.757957+00:00 ubuntu-victim sshd-session[1969]: Invalid user admin from 192.168.56.101 port 55514
+2026-06-23T12:37:18.775074+00:00 ubuntu-victim sshd-session[1969]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:18.776716+00:00 ubuntu-victim unix_chkpwd[1988]: password check failed for user (root)
+2026-06-23T12:37:18.778060+00:00 ubuntu-victim sshd-session[1969]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:18.787827+00:00 ubuntu-victim sshd-session[1970]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.790837+00:00 ubuntu-victim unix_chkpwd[1989]: password check failed for user (root)
+2026-06-23T12:37:18.791886+00:00 ubuntu-victim sshd-session[1960]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.798342+00:00 ubuntu-victim unix_chkpwd[1990]: password check failed for user (root)
+2026-06-23T12:37:18.799168+00:00 ubuntu-victim sshd-session[1964]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=root
+2026-06-23T12:37:18.819235+00:00 ubuntu-victim sshd-session[1974]: Invalid user admin from 192.168.56.101 port 55542
+2026-06-23T12:37:18.826155+00:00 ubuntu-victim sshd-session[1974]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:18.826306+00:00 ubuntu-victim sshd-session[1974]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:20.265603+00:00 ubuntu-victim sshd-session[1962]: Failed password for invalid user admin from 192.168.56.101 port 55494 ssh2
+2026-06-23T12:37:20.295055+00:00 ubuntu-victim sshd-session[1962]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:20.370657+00:00 ubuntu-victim sshd-session[1954]: Failed password for root from 192.168.56.101 port 55434 ssh2
+2026-06-23T12:37:20.402644+00:00 ubuntu-victim sshd-session[1952]: Failed password for root from 192.168.56.101 port 55396 ssh2
+2026-06-23T12:37:20.443584+00:00 ubuntu-victim sshd-session[1961]: Failed password for root from 192.168.56.101 port 55480 ssh2
+2026-06-23T12:37:20.496466+00:00 ubuntu-victim sshd-session[1956]: Failed password for root from 192.168.56.101 port 55454 ssh2
+2026-06-23T12:37:20.558651+00:00 ubuntu-victim sshd-session[1953]: Failed password for root from 192.168.56.101 port 55410 ssh2
+2026-06-23T12:37:20.722675+00:00 ubuntu-victim sshd-session[1969]: Failed password for invalid user admin from 192.168.56.101 port 55514 ssh2
+2026-06-23T12:37:20.747643+00:00 ubuntu-victim sshd-session[1957]: Failed password for root from 192.168.56.101 port 55456 ssh2
+2026-06-23T12:37:20.791557+00:00 ubuntu-victim sshd-session[1955]: Failed password for root from 192.168.56.101 port 55438 ssh2
+2026-06-23T12:37:20.863067+00:00 ubuntu-victim sshd-session[1960]: Failed password for root from 192.168.56.101 port 55464 ssh2
+2026-06-23T12:37:20.916650+00:00 ubuntu-victim sshd-session[1974]: Failed password for invalid user admin from 192.168.56.101 port 55542 ssh2
+2026-06-23T12:37:20.952906+00:00 ubuntu-victim sshd-session[1970]: Failed password for root from 192.168.56.101 port 55528 ssh2
+2026-06-23T12:37:21.062890+00:00 ubuntu-victim sshd-session[1964]: Failed password for root from 192.168.56.101 port 55504 ssh2
+2026-06-23T12:37:21.194124+00:00 ubuntu-victim sshd[1547]: drop connection #14 from [192.168.56.101]:50968 on [192.168.56.102]:22 Maxstartups
+2026-06-23T12:37:21.196610+00:00 ubuntu-victim sshd-session[1952]: Received disconnect from 192.168.56.101 port 55396:11: Bye Bye [preauth]
+2026-06-23T12:37:21.196866+00:00 ubuntu-victim sshd-session[1952]: Disconnected from authenticating user root 192.168.56.101 port 55396 [preauth]
+2026-06-23T12:37:21.345149+00:00 ubuntu-victim sshd-session[1953]: Received disconnect from 192.168.56.101 port 55410:11: Bye Bye [preauth]
+2026-06-23T12:37:21.345441+00:00 ubuntu-victim sshd-session[1953]: Disconnected from authenticating user root 192.168.56.101 port 55410 [preauth]
+2026-06-23T12:37:21.372333+00:00 ubuntu-victim sshd[1547]: drop connection #14 from [192.168.56.101]:50986 on [192.168.56.102]:22 Maxstartups
+2026-06-23T12:37:21.380736+00:00 ubuntu-victim sshd-session[1954]: Received disconnect from 192.168.56.101 port 55434:11: Bye Bye [preauth]
+2026-06-23T12:37:21.380868+00:00 ubuntu-victim sshd-session[1954]: Disconnected from authenticating user root 192.168.56.101 port 55434 [preauth]
+2026-06-23T12:37:21.460147+00:00 ubuntu-victim sshd[1547]: drop connection #14 from [192.168.56.101]:50996 on [192.168.56.102]:22 Maxstartups
+2026-06-23T12:37:21.474986+00:00 ubuntu-victim sshd-session[1956]: Received disconnect from 192.168.56.101 port 55454:11: Bye Bye [preauth]
+2026-06-23T12:37:21.475489+00:00 ubuntu-victim sshd-session[1956]: Disconnected from authenticating user root 192.168.56.101 port 55454 [preauth]
+2026-06-23T12:37:21.485325+00:00 ubuntu-victim sshd-session[1955]: Received disconnect from 192.168.56.101 port 55438:11: Bye Bye [preauth]
+2026-06-23T12:37:21.485582+00:00 ubuntu-victim sshd-session[1955]: Disconnected from authenticating user root 192.168.56.101 port 55438 [preauth]
+2026-06-23T12:37:21.493688+00:00 ubuntu-victim sshd-session[1959]: Failed password for root from 192.168.56.101 port 55458 ssh2
+2026-06-23T12:37:21.511481+00:00 ubuntu-victim sshd[1547]: srclimit_penalise: 192.168.56.101/32: activating ipv4 penalty of 20 seconds for penalty: failed authentication
+2026-06-23T12:37:21.516443+00:00 ubuntu-victim sshd-session[1957]: Received disconnect from 192.168.56.101 port 55456:11: Bye Bye [preauth]
+2026-06-23T12:37:21.516501+00:00 ubuntu-victim sshd-session[1957]: Disconnected from authenticating user root 192.168.56.101 port 55456 [preauth]
+2026-06-23T12:37:21.520620+00:00 ubuntu-victim sshd[1547]: drop connection #15 from [192.168.56.101]:51022 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T12:37:21.533284+00:00 ubuntu-victim sshd-session[1961]: Received disconnect from 192.168.56.101 port 55480:11: Bye Bye [preauth]
+2026-06-23T12:37:21.533574+00:00 ubuntu-victim sshd-session[1961]: Disconnected from authenticating user root 192.168.56.101 port 55480 [preauth]
+2026-06-23T12:37:21.543090+00:00 ubuntu-victim sshd[1547]: PerSourcePenalties logging rate-limited: additional 25 connections dropped
+2026-06-23T12:37:21.545563+00:00 ubuntu-victim sshd-session[1991]: Invalid user admin from 192.168.56.101 port 50978
+2026-06-23T12:37:21.569173+00:00 ubuntu-victim sshd[1547]: drop connection #14 from [192.168.56.101]:51034 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T12:37:21.595407+00:00 ubuntu-victim sshd[1547]: drop connection #13 from [192.168.56.101]:51038 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T12:37:21.597640+00:00 ubuntu-victim sshd-session[1991]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:21.597850+00:00 ubuntu-victim sshd-session[1991]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:21.602467+00:00 ubuntu-victim sshd-session[1959]: Received disconnect from 192.168.56.101 port 55458:11: Bye Bye [preauth]
+2026-06-23T12:37:21.602683+00:00 ubuntu-victim sshd-session[1959]: Disconnected from authenticating user root 192.168.56.101 port 55458 [preauth]
+2026-06-23T12:37:21.617653+00:00 ubuntu-victim sshd[1547]: drop connection #13 from [192.168.56.101]:51040 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T12:37:21.633722+00:00 ubuntu-victim sshd[1547]: drop connection #11 from [192.168.56.101]:51050 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T12:37:21.644610+00:00 ubuntu-victim sshd[1547]: drop connection #11 from [192.168.56.101]:51052 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T12:37:21.650442+00:00 ubuntu-victim sshd-session[1992]: Invalid user admin from 192.168.56.101 port 50982
+2026-06-23T12:37:21.666551+00:00 ubuntu-victim sshd-session[1970]: Received disconnect from 192.168.56.101 port 55528:11: Bye Bye [preauth]
+2026-06-23T12:37:21.666875+00:00 ubuntu-victim sshd-session[1970]: Disconnected from authenticating user root 192.168.56.101 port 55528 [preauth]
+2026-06-23T12:37:21.686250+00:00 ubuntu-victim sshd[1547]: drop connection #11 from [192.168.56.101]:51062 on [192.168.56.102]:22 penalty: failed authentication
+2026-06-23T12:37:21.695381+00:00 ubuntu-victim sshd-session[1960]: Received disconnect from 192.168.56.101 port 55464:11: Bye Bye [preauth]
+2026-06-23T12:37:21.695514+00:00 ubuntu-victim sshd-session[1960]: Disconnected from authenticating user root 192.168.56.101 port 55464 [preauth]
+2026-06-23T12:37:21.718572+00:00 ubuntu-victim sshd-session[1992]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:21.722434+00:00 ubuntu-victim sshd-session[1992]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:21.744270+00:00 ubuntu-victim sshd-session[1964]: Received disconnect from 192.168.56.101 port 55504:11: Bye Bye [preauth]
+2026-06-23T12:37:21.744462+00:00 ubuntu-victim sshd-session[1964]: Disconnected from authenticating user root 192.168.56.101 port 55504 [preauth]
+2026-06-23T12:37:21.780218+00:00 ubuntu-victim sshd-session[1962]: Failed password for invalid user admin from 192.168.56.101 port 55494 ssh2
+2026-06-23T12:37:21.835822+00:00 ubuntu-victim sshd-session[1996]: Invalid user admin from 192.168.56.101 port 51004
+2026-06-23T12:37:21.853137+00:00 ubuntu-victim sshd-session[1995]: Invalid user admin from 192.168.56.101 port 50988
+2026-06-23T12:37:21.856687+00:00 ubuntu-victim sshd-session[1996]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:21.857469+00:00 ubuntu-victim sshd-session[1996]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:21.861586+00:00 ubuntu-victim sshd-session[1997]: Invalid user admin from 192.168.56.101 port 51016
+2026-06-23T12:37:21.869371+00:00 ubuntu-victim sshd-session[1995]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:21.869590+00:00 ubuntu-victim sshd-session[1995]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:21.871047+00:00 ubuntu-victim sshd-session[1997]: pam_unix(sshd:auth): check pass; user unknown
+2026-06-23T12:37:21.871225+00:00 ubuntu-victim sshd-session[1997]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:21.971423+00:00 ubuntu-victim sshd-session[1962]: Received disconnect from 192.168.56.101 port 55494:11: Bye Bye [preauth]
+2026-06-23T12:37:21.972514+00:00 ubuntu-victim sshd-session[1962]: Disconnected from invalid user admin 192.168.56.101 port 55494 [preauth]
+2026-06-23T12:37:21.972887+00:00 ubuntu-victim sshd-session[1962]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+2026-06-23T12:37:22.112475+00:00 ubuntu-victim sshd-session[1969]: Received disconnect from 192.168.56.101 port 55514:11: Bye Bye [preauth]
+2026-06-23T12:37:22.115707+00:00 ubuntu-victim sshd-session[1969]: Disconnected from invalid user admin 192.168.56.101 port 55514 [preauth]
+2026-06-23T12:37:22.167171+00:00 ubuntu-victim sshd-session[1974]: Received disconnect from 192.168.56.101 port 55542:11: Bye Bye [preauth]
+2026-06-23T12:37:22.169484+00:00 ubuntu-victim sshd-session[1974]: Disconnected from invalid user admin 192.168.56.101 port 55542 [preauth]
+2026-06-23T12:37:23.392078+00:00 ubuntu-victim sshd-session[1992]: Failed password for invalid user admin from 192.168.56.101 port 50982 ssh2
+2026-06-23T12:37:23.404928+00:00 ubuntu-victim sshd-session[1997]: Failed password for invalid user admin from 192.168.56.101 port 51016 ssh2
+2026-06-23T12:37:23.548400+00:00 ubuntu-victim sshd-session[1997]: Received disconnect from 192.168.56.101 port 51016:11: Bye Bye [preauth]
+2026-06-23T12:37:23.548699+00:00 ubuntu-victim sshd-session[1997]: Disconnected from invalid user admin 192.168.56.101 port 51016 [preauth]
+2026-06-23T12:37:23.839641+00:00 ubuntu-victim sshd-session[1995]: Failed password for invalid user admin from 192.168.56.101 port 50988 ssh2
+2026-06-23T12:37:24.103908+00:00 ubuntu-victim sshd-session[1996]: Failed password for invalid user admin from 192.168.56.101 port 51004 ssh2
+2026-06-23T12:37:24.237817+00:00 ubuntu-victim sshd-session[1991]: Failed password for invalid user admin from 192.168.56.101 port 50978 ssh2
+2026-06-23T12:37:24.900222+00:00 ubuntu-victim sshd-session[1991]: Received disconnect from 192.168.56.101 port 50978:11: Bye Bye [preauth]
+2026-06-23T12:37:24.900533+00:00 ubuntu-victim sshd-session[1991]: Disconnected from invalid user admin 192.168.56.101 port 50978 [preauth]
+2026-06-23T12:37:25.008456+00:00 ubuntu-victim sshd-session[1992]: Received disconnect from 192.168.56.101 port 50982:11: Bye Bye [preauth]
+2026-06-23T12:37:25.008764+00:00 ubuntu-victim sshd-session[1992]: Disconnected from invalid user admin 192.168.56.101 port 50982 [preauth]
+2026-06-23T12:37:25.184831+00:00 ubuntu-victim sshd-session[1996]: Received disconnect from 192.168.56.101 port 51004:11: Bye Bye [preauth]
+2026-06-23T12:37:25.185053+00:00 ubuntu-victim sshd-session[1996]: Disconnected from invalid user admin 192.168.56.101 port 51004 [preauth]
+2026-06-23T12:37:25.202417+00:00 ubuntu-victim sshd-session[1995]: Received disconnect from 192.168.56.101 port 50988:11: Bye Bye [preauth]
+2026-06-23T12:37:25.207608+00:00 ubuntu-victim sshd-session[1995]: Disconnected from invalid user admin 192.168.56.101 port 50988 [preauth]
+2026-06-23T12:37:56.232506+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T12:37:56.275908+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log
+2026-06-23T12:37:56.276161+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-23T12:38:13.236601+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T12:38:13.236990+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log -/auth.log
+2026-06-23T12:38:13.249145+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session closed for user root
+2026-06-23T12:40:10.835273+00:00 ubuntu-victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by anain(uid=1000)
+2026-06-23T12:40:10.836980+00:00 ubuntu-victim sudo: anain : TTY=/dev/tty1 ; PWD=/home/anain ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/anain/auth.log

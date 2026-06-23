@@ -1,0 +1,30 @@
+# Query 1 - Failed SSH Login Detection
+
+index=main sourcetype=linux_secure "Failed password"
+| rex field=_raw "Failed password for (?<user>\S+) from (?<src_ip>\S+) port"
+| table _time,user,src_ip
+
+# Query 2 - SSH Brute Force Detection
+
+index=main sourcetype=linux_secure "Failed password"
+| rex field=_raw "Failed password for (?<user>\S+) from (?<src_ip>\S+) port"
+| stats count as failures by src_ip,user
+| where failures > 5
+| eval severity="HIGH"
+| eval mitre="T1110 - Brute Force"
+| table src_ip,user,failures,severity,mitre
+
+# Query 3 - Successful Brute Force Detection
+
+index=main sourcetype=linux_secure ("Failed password" OR "Accepted password")
+| rex field=_raw "(?<status>Failed|Accepted) password for (?<user>\S+) from (?<src_ip>\S+)"
+| stats count(eval(status="Failed")) as failures, count(eval(status="Accepted")) as successes by src_ip,user
+| where failures > 5 AND successes > 0
+| eval alert="CRITICAL - Brute Force Succeeded"
+| eval mitre="T1110.001 - Password Guessing"
+| table src_ip,user,failures,successes,alert,mitre
+
+# Query 4 - Failed Login Timeline
+
+index=main sourcetype=linux_secure "Failed password"
+| timechart span=1m count as "Failed Logins"

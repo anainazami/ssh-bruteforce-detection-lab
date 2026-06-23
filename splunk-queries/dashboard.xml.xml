@@ -1,0 +1,334 @@
+
+<dashboard version="2" theme="light">
+    <label>SSH Brute-Force Detection - SOC View</label>
+    <description></description>
+    <definition><![CDATA[
+{
+	"visualizations": {
+		"viz_IGbLh2Ry": {
+			"type": "splunk.line",
+			"dataSources": {
+				"primary": "ds_OLjlLyE8"
+			},
+			"title": "Attack Timeline",
+			"containerOptions": {
+				"title": {
+					"color": "#C2185B"
+				},
+				"description": {
+					"color": "#FF6ACE"
+				}
+			},
+			"options": {
+				"backgroundColor": "#FFD6E0",
+				"seriesColorsByField": {
+					"count": "#ff69b4"
+				}
+			},
+			"description": "Monitors failed SSH login attempts over time.  Sudden spikes indicate active brute-force bursts  from an attacking machine. Mapped to MITRE  ATT&CK T1110 - Brute Force.."
+		},
+		"viz_hKZNXTpv": {
+			"type": "splunk.bar",
+			"dataSources": {
+				"primary": "ds_IIh5vjHo"
+			},
+			"containerOptions": {
+				"title": {
+					"color": "#C2185B"
+				},
+				"description": {
+					"color": "#FF6ACE"
+				}
+			},
+			"title": "Top Attacking  IPs",
+			"showProgressBar": true,
+			"showLastUpdated": false,
+			"options": {
+				"x": "> primary | seriesByName('src_ip')",
+				"y": "> primary | frameBySeriesNames('count')",
+				"y2": "> primary | frameBySeriesNames('count')",
+				"backgroundColor": "#FFD6E0",
+				"seriesColors": [
+					"#FF69B4",
+					"#009CEB",
+					"#00CDAF",
+					"#DD9900",
+					"#FF677B",
+					"#CB2196",
+					"#813193",
+					"#0051B5",
+					"#008C80",
+					"#99B100",
+					"#FFA476",
+					"#FF6ACE",
+					"#AE8CFF",
+					"#00689D",
+					"#00490A",
+					"#465D00",
+					"#9D6300",
+					"#F6540B",
+					"#FF969E",
+					"#E47BFE"
+				]
+			},
+			"description": "Ranks source IPs by total failed login attempts.  Identifies the most aggressive attacking hosts on the network for threat hunting and blocking."
+		},
+		"viz_tiap0Ruv": {
+			"type": "splunk.table",
+			"dataSources": {
+				"primary": "ds_UJxBuGTx"
+			},
+			"title": "Brute Force Events",
+			"containerOptions": {
+				"title": {
+					"color": "#C2185B"
+				},
+				"description": {
+					"color": "#FF6ACE"
+				}
+			},
+			"showProgressBar": true,
+			"showLastUpdated": false,
+			"cornerRadius": [
+				8,
+				8,
+				8,
+				8
+			],
+			"description": "Row-level log table showing exact timestamps,  source IPs and targeted usernames. Enables  analysts to investigate and triage individual  attack events in real time.",
+			"options": {
+				"tableFormat": {
+					"headerAlign": "center",
+					"align": "center",
+					"rowBackgroundColors": "> table | gradient(tableFormatEditorConfig)",
+					"headerBackgroundColor": "> backgroundColor | setColorChannel(tableHeaderBackgroundColorConfig)",
+					"headerColor": "> headerBackgroundColor | maxContrast(tableRowColorMaxContrast)"
+				},
+				"backgroundColor": "#FFF0F5"
+			},
+			"context": {
+				"tableFormatEditorConfig": {
+					"colors": [
+						"#ffffff",
+						"#cc0ad6"
+					]
+				}
+			}
+		},
+		"viz_3MakhfZb": {
+			"type": "splunk.singlevalue",
+			"dataSources": {
+				"primary": "ds_CVskXToL"
+			},
+			"title": "Compromised Accounts",
+			"containerOptions": {
+				"title": {
+					"color": "#C2185B"
+				},
+				"description": {
+					"color": "#FFB6C1"
+				}
+			},
+			"cornerRadius": [
+				37,
+				37,
+				37,
+				37
+			],
+			"context": {
+				"gaugeColorEditorConfig": [
+					{
+						"value": "#ffb6c1",
+						"to": 30
+					},
+					{
+						"value": "#ff69b4",
+						"from": 30,
+						"to": 70
+					},
+					{
+						"value": "#c2185b",
+						"from": 70
+					}
+				]
+			},
+			"showProgressBar": true,
+			"showLastUpdated": false,
+			"description": "CRITICAL: Shows successful logins detected after  repeated failures — indicating possible account  compromise. Maps to MITRE T1110.001 - Password  Guessing. Immediate investigation required.",
+			"options": {
+				"backgroundColor": "#FFF0F5",
+				"majorColor": "#FF6ACE",
+				"trendColor": "#FF6ACE"
+			}
+		}
+	},
+	"dataSources": {
+		"ds_OLjlLyE8": {
+			"type": "ds.search",
+			"options": {
+				"query": "index=main sourcetype=linux_secure \"Failed password\"\r\n| rex field=_raw \"Failed password for (?<user>\\S+)\"\r\n| eval minute=strftime(_time, \"%H:%M\")\r\n| stats count by minute, user\r\n| sort minute",
+				"queryParameters": {
+					"earliest": "0",
+					"latest": ""
+				}
+			},
+			"name": "Search_1"
+		},
+		"ds_v5LWUtjj": {
+			"type": "ds.search",
+			"options": {
+				"query": "index=main sourcetype=linux_secure \"Failed\" \n| timechart span=1m count as \"Failed Logins\""
+			},
+			"name": "Search_1 copy 1"
+		},
+		"ds_IIh5vjHo": {
+			"type": "ds.search",
+			"options": {
+				"query": "index=main sourcetype=linux_secure \"Failed password\"\r\n| rex field=_raw \"from (?<src_ip>\\S+) port\"\r\n| stats count by src_ip\r\n| sort -count",
+				"queryParameters": {
+					"earliest": "0",
+					"latest": ""
+				}
+			},
+			"name": "Search_2"
+		},
+		"ds_UJxBuGTx": {
+			"type": "ds.search",
+			"options": {
+				"query": "index=main sourcetype=linux_secure \"Failed password\"\r\n| rex field=_raw \"Failed password for (?<user>\\S+) from (?<src_ip>\\S+) port\"\r\n| where isnotnull(src_ip) AND isnotnull(user)\r\n| table _time, src_ip, user\r\n| sort -_time",
+				"queryParameters": {
+					"earliest": "0",
+					"latest": ""
+				}
+			},
+			"name": "Search_3"
+		},
+		"ds_CVskXToL": {
+			"type": "ds.search",
+			"options": {
+				"query": "index=main sourcetype=linux_secure \"Accepted password\"\r\n| rex field=_raw \"Accepted password for (?<user>\\S+) from (?<src_ip>\\S+)\"\r\n| stats count as \"Successful Logins\"",
+				"queryParameters": {
+					"earliest": "0",
+					"latest": ""
+				}
+			},
+			"name": "Search_4"
+		},
+		"ds_qSX734tv": {
+			"type": "ds.search",
+			"options": {
+				"query": "index=main sourcetype=linux_secure \"Failed password\"\r\n| rex field=_raw \"Failed password for (?<user>\\S+) from (?<src_ip>\\S+) port\"\r\n| where isnotnull(src_ip) AND isnotnull(user)\r\n| table _time, src_ip, user\r\n| sort -_time",
+				"queryParameters": {
+					"earliest": "0",
+					"latest": ""
+				}
+			},
+			"name": "Search_3 copy 2"
+		}
+	},
+	"defaults": {
+		"dataSources": {
+			"ds.search": {
+				"options": {
+					"queryParameters": {
+						"latest": "$global_time.latest$",
+						"earliest": "$global_time.earliest$"
+					}
+				}
+			},
+			"ds.spl2": {
+				"options": {
+					"queryParameters": {
+						"latest": "$global_time.latest$",
+						"earliest": "$global_time.earliest$"
+					}
+				}
+			}
+		},
+		"visualizations": {
+			"global": {
+				"showProgressBar": true
+			}
+		}
+	},
+	"inputs": {
+		"input_global_trp": {
+			"type": "input.timerange",
+			"options": {
+				"token": "global_time",
+				"defaultValue": "-24h@h,now"
+			},
+			"title": "Global Time Range"
+		}
+	},
+	"layout": {
+		"options": {},
+		"globalInputs": [
+			"input_global_trp"
+		],
+		"tabs": {
+			"items": [
+				{
+					"layoutId": "layout_1",
+					"label": "New tab"
+				}
+			]
+		},
+		"layoutDefinitions": {
+			"layout_1": {
+				"type": "grid",
+				"structure": [
+					{
+						"item": "viz_tiap0Ruv",
+						"type": "block",
+						"position": {
+							"x": 0,
+							"y": 800,
+							"w": 1440,
+							"h": 400
+						}
+					},
+					{
+						"item": "viz_IGbLh2Ry",
+						"type": "block",
+						"position": {
+							"x": 0,
+							"y": 0,
+							"w": 1440,
+							"h": 400
+						}
+					},
+					{
+						"item": "viz_hKZNXTpv",
+						"type": "block",
+						"position": {
+							"x": 0,
+							"y": 400,
+							"w": 1440,
+							"h": 400
+						}
+					},
+					{
+						"item": "viz_3MakhfZb",
+						"type": "block",
+						"position": {
+							"x": 0,
+							"y": 1200,
+							"w": 1440,
+							"h": 400
+						}
+					}
+				],
+				"options": {
+					"width": 1440,
+					"height": 960,
+					"backgroundColor": "#FFD6E0"
+				}
+			}
+		}
+	},
+	"description": "",
+	"title": "SSH Brute-Force Detection - SOC View"
+}
+    ]]></definition>
+</dashboard>
